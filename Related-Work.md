@@ -1,5 +1,3 @@
-# Related Work
-
 This page provides an overview of key resources related to **Gropius**, including documentation, mockups, test environments, repositories, and research papers.
 
 ## 📌 Gropius Resources

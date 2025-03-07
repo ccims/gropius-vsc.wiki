@@ -1,5 +1,3 @@
-# Gropius Metamodel Explained
-
 ## 🚀 Functionality
 
 - **Architecture Graph**: A structured representation mapping components, interfaces, and their relationships.

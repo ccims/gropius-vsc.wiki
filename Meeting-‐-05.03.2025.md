@@ -62,5 +62,5 @@
 ---
 
 ### 🏁 Next Meeting
-- **Planned Date:** [DD.MM.YYYY]
+- **Planned Date:** [19.03.2025]
 - **Topics to Cover:** **Finalizing Workspace View structure & UI decisions**.

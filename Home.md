@@ -48,9 +48,6 @@ Stay updated with meeting discussions, decisions, and action items.
 - **[Meeting - 08.01.2025](https://github.com/ccims/gropius-vsc/wiki/Meeting-%E2%80%90-08.01.2025)**
 - **[Meeting - 05.03.2025](https://github.com/ccims/gropius-vsc/wiki/Meeting-%E2%80%90-05.03.2025)**
 
-### 🔹 [Biweekly Meetings](https://github.com/ccims/gropius-vsc/wiki/Biweekly-05.03.2025)
-Stay updated with our **biweekly meetings** and discussions. The next meeting: **05.03.2025**.
-
 ---
 
 For any questions or feedback, feel free to reach out to the team!

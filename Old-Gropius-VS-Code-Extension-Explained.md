@@ -1,5 +1,3 @@
-# Old Gropius VS Code Extension Explained
-
 ## 🎥 Video Explanation
 
 For an in-depth explanation, watch the following video:  

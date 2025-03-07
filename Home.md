@@ -40,9 +40,6 @@ Learn how to add templates for GraphQL components to streamline your development
 ### 🔹 [Biweekly Meetings](https://github.com/ccims/gropius-vsc/wiki/Biweekly-05.03.2025)
 Stay updated with our **biweekly meetings** and discussions. The next meeting: **05.03.2025**.
 
-### 🔹 [General Information About Gropius](https://github.com/ccims/gropius-vsc/wiki/General-information-about-gropius)
-Get an overview of Gropius, its features, and how it integrates with your development workflow.
-
 ---
 
 For any questions or feedback, feel free to reach out to the team!

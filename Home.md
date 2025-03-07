@@ -17,7 +17,22 @@ This documentation provides resources and guides to help you get started and mak
 ## Useful Links
 
 ### 🔹 [Related Work](https://github.com/ccims/gropius-vsc/wiki/Related-Work)
-Check related work regarding Gropius, ranging from resources, documentation, design and UI, research and documentation and also testing and demos.
+Check related work regarding Gropius, ranging from resources, documentation, design and UI, research and documentation, and also testing and demos.
+
+### 🔹 Concepts Explained
+Explore key concepts related to Gropius and its integration with VS Code.
+
+- **[Gropius Metamodel Explained](https://github.com/ccims/gropius-vsc/wiki/Gropius-Metamodell-Explained)**  
+  Learn about the Gropius **architecture graph**, templates, issue management, and authentication.
+
+- **[Old Gropius VS Code Extension Explained](https://github.com/ccims/gropius-vsc/wiki/Old-Gropius-VS-Code-Extension-Explained)**  
+  Understand the features and limitations of the previous Gropius VS Code extension.
+
+- **[New Gropius VS Code Extension Explained](https://github.com/ccims/gropius-vsc/wiki/New-Gropius-VS-Code-Extension-Explained)**  
+  Discover the improvements, wanted functionality, and web-based enhancements in the new extension.
+
+- **[Workspaces](https://github.com/ccims/gropius-vsc/wiki/Workspaces)**  
+  Understand how **workspaces** are managed within the extension and how they can help organize your projects.
 
 ### 🔹 [Adding Templates for GraphQL Components](https://github.com/ccims/gropius-vsc/wiki/Adding-templates-for-GraphQL-components)
 Learn how to add templates for GraphQL components to streamline your development process.
@@ -27,9 +42,6 @@ Stay updated with our **biweekly meetings** and discussions. The next meeting: *
 
 ### 🔹 [General Information About Gropius](https://github.com/ccims/gropius-vsc/wiki/General-information-about-gropius)
 Get an overview of Gropius, its features, and how it integrates with your development workflow.
-
-### 🔹 [Workspaces](https://github.com/ccims/gropius-vsc/wiki/Workspaces)
-Understand how **workspaces** are managed within the extension and how they can help organize your projects.
 
 ---
 

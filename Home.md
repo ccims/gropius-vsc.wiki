@@ -16,16 +16,16 @@ This documentation provides resources and guides to help you get started and mak
 
 ## Useful Links
 
-### 🔹 [Adding Templates for GraphQL Components](https://github.com/Theoneman48/gropius_vsc_extension_wiki/wiki/Adding-templates-for-GraphQL-components)
+### 🔹 [Adding Templates for GraphQL Components](https://github.com/ccims/gropius-vsc/wiki/Adding-templates-for-GraphQL-components)
 Learn how to add templates for GraphQL components to streamline your development process.
 
-### 🔹 [Biweekly Meetings](https://github.com/Theoneman48/gropius_vsc_extension_wiki/wiki/Biweekly-05.03.2025)
+### 🔹 [Biweekly Meetings](https://github.com/ccims/gropius-vsc/wiki/Biweekly-05.03.2025)
 Stay updated with our **biweekly meetings** and discussions. The next meeting: **05.03.2025**.
 
-### 🔹 [General Information About Gropius](https://github.com/Theoneman48/gropius_vsc_extension_wiki/wiki/General-information-about-gropius)
+### 🔹 [General Information About Gropius](https://github.com/ccims/gropius-vsc/wiki/General-information-about-gropius)
 Get an overview of Gropius, its features, and how it integrates with your development workflow.
 
-### 🔹 [Workspaces](https://github.com/Theoneman48/gropius_vsc_extension_wiki/wiki/Workspaces)
+### 🔹 [Workspaces](https://github.com/ccims/gropius-vsc/wiki/Workspaces)
 Understand how **workspaces** are managed within the extension and how they can help organize your projects.
 
 ---

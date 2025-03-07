@@ -17,7 +17,7 @@ This documentation provides resources and guides to help you get started and mak
 ## Useful Links
 
 ### 🔹 [Related Work](https://github.com/ccims/gropius-vsc/wiki/Related-Work)
-Check related work regarding Gropius, randing from resources, documentation, design and UI, research and documentation and also testing and demos.
+Check related work regarding Gropius, ranging from resources, documentation, design and UI, research and documentation and also testing and demos.
 
 ### 🔹 [Adding Templates for GraphQL Components](https://github.com/ccims/gropius-vsc/wiki/Adding-templates-for-GraphQL-components)
 Learn how to add templates for GraphQL components to streamline your development process.

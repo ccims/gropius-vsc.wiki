@@ -1,5 +1,3 @@
-# 📝 Meeting - 10.12.2024
-
 ## 📅 Date & Time
 - **Date:** 10.12.2024
 - **Time:** [HH:MM] (Time Zone)

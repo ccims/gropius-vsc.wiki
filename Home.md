@@ -37,6 +37,17 @@ Explore key concepts related to Gropius and its integration with VS Code.
 ### 🔹 [Adding Templates for GraphQL Components](https://github.com/ccims/gropius-vsc/wiki/Adding-templates-for-GraphQL-components)
 Learn how to add templates for GraphQL components to streamline your development process.
 
+### 🔹 Meetings
+Stay updated with meeting discussions, decisions, and action items.
+
+- **[Meeting Template](https://github.com/ccims/gropius-vsc/wiki/Meeting-Template)**
+- **[Meeting ‐ 10.12.2024](https://github.com/ccims/gropius-vsc/wiki/Meeting-%E2%80%90-10.12.2024)**
+- **[Meeting - 06.11.2024](https://github.com/ccims/gropius-vsc/wiki/Meeting-%E2%80%90-06.11.2024)**
+- **[Meeting - 20.11.2024](https://github.com/ccims/gropius-vsc/wiki/Meeting-%E2%80%90-20.11.2024)**
+- **[Meeting ‐ 24.11.2024](https://github.com/ccims/gropius-vsc/wiki/Meeting-%E2%80%90-24.11.2024)**
+- **[Meeting - 08.01.2025](https://github.com/ccims/gropius-vsc/wiki/Meeting-%E2%80%90-08.01.2025)**
+- **[Meeting - 05.03.2025](https://github.com/ccims/gropius-vsc/wiki/Meeting-%E2%80%90-05.03.2025)**
+
 ### 🔹 [Biweekly Meetings](https://github.com/ccims/gropius-vsc/wiki/Biweekly-05.03.2025)
 Stay updated with our **biweekly meetings** and discussions. The next meeting: **05.03.2025**.
 

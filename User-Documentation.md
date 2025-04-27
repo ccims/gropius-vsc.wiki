@@ -65,10 +65,14 @@ After having added the repositories we want to work on in our workspace, and hav
 
 ### 2. Component Versions View
 
-A thing to note is that, in Gropius, we do not directly work on components, but rather, we instead work on component versions.
+A thing to note is that, in Gropius, we do not directly work on components, but rather, we instead work on component versions. Inside the component versions view, we see a structure that lists all repositories currently opened in our workspace, the components affected by those repositories and also the component versions worked upon.
+
+E.g., we have a component called _Order Management Service_. When we hover over it, we can see its respective description and learn that it is a service responsible for _processing and validating orders_. Furthermore, we can also learn that, currently, there is only one version of it affected by the corresponding repository opened so far, and that is _v2_. But, as already stated, we work inside a workspace that consists of different repositories. This is why we can also see the same component listed under the repository multi-component-root. There, the code opened affects two versions of the service, those being _v1_ and _v2_.
 
 <!-- Component Versions -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/4776fcc4-e4c8-43aa-ae40-4985d88e3d0e" />
+
+Gropius manages cross-component issues, so it would also be helpful to be able to view all issues affecting a component or a component version. Because of this, when clicking on a component or a component version, one can see all relevant issues in the following view.
 
 ---
 

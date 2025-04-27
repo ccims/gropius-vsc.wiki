@@ -229,9 +229,15 @@ Another handy utility of the Issue Details view is that one can also follow up a
 <!-- Related Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b6ab4994-4d46-46af-a0a6-7210ef238dc0" />
 
+For each issue, we can edit its outgoing relations. This would include editing the relation type, removing already existing outgoing relations or adding and specifying new ones. As for the incoming relations, they are defined by the respective origin issues.
+
+In the following, it is shown how to change the relation type of a listed outgoing relation.
+
 <!-- Edit Outgoing Relations -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/89297407-4620-4b8d-9ccc-4f316c58943f" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/349ce9ed-8ab8-4972-b78d-cb1c7dabe4af" />
+
+If needed, we can also add new outgoing relations. This requires choosing the appropriate issue (as an outgoing reletation), as well as the relation type (e.g., _Duplicate_, _Part of_ or _Depends on_).
 
 <!-- Add Outgoing Relations -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/5b354142-e952-4973-9d1a-9ce23a2930dd" />
@@ -241,12 +247,16 @@ Another handy utility of the Issue Details view is that one can also follow up a
 
 #### Assignments
 
+One can also view whether different users are assigned to the given issue. In our example, only the _System-Admin_ has been assigned with dealing with the aforementioned _Load Balancing and Horizontal Scaling_.
+
 <!-- Assignments -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b32dc060-fefc-4028-8a83-854b265079f8" />
 
 ---
 
 #### Artifacts
+
+Another neat functionality of the extension are artifacts. These are basically code or text snippets related to an issue that one can link and view at any given time. As an example, as an artifact, we could link the exact function from where our issue originates.
 
 <!-- Artifacts -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7e5b7d9d-da47-4664-a085-0bf09d1b270e" />
@@ -255,10 +265,10 @@ Another handy utility of the Issue Details view is that one can also follow up a
 
 #### Templated Fields
 
+Templated fields and additional pieces of information that help specify an issue. Thei are defined in the browser application and viewed here.
+
 <!-- Estimated Effort -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/079e9d62-e183-44cc-a64b-52b8d3491fd1" />
-
-<!-- ... -->
 
 ---
 

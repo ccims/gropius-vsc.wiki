@@ -9,9 +9,31 @@ As for the **Gropius Visual Studio Code extension**, it has been created in orde
 
 ## Functionality
 
-As already stated, the aim of the extension is to bring the functionality already available in the browser application into Visual Studio Code. In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose, how they are implemented in the browser application, and what their respective counterpart looks like in the extension. We describe each usage scenario in detail and include images to make the explanations more intuitive and easier to understand.
+As already stated, the aim of the extension is to bring the functionality already available in the browser application into Visual Studio Code. In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose and how to use them, also including images to make the explanations more intuitive and easier to understand.
 
 The extension consists of the following views — a workspace view, component versions view, component issues view, issue details view and project graphs.
+
+The extension consists of the following views — a workspace view, component versions view, component issues view, issue details view and project graphs.
+
+<details>
+<summary>🔹 Navigation Links</summary>
+
+- [Workspace View](#1-workspace-view)
+- [Component Versions View](#2-component-versions-view)
+- [Component Issues View](#3-component-issues-view)
+- [Issue Details View](#4-issue-details-view)
+  - [Relevant Information](#relevant-information)
+  - [Labels](#labels)
+  - [Affected Entities](#affected-entities)
+  - [Description](#description)
+  - [Comments](#comments)
+  - [Related Issues](#related-issues)
+  - [Assignments](#assignments)
+  - [Artifacts](#artifacts)
+  - [Templated Fields](#templated-fields)
+- [Project Graphs](#5-project-graphs)
+
+</details>
 
 ---
 
@@ -57,7 +79,11 @@ The extension consists of the following views — a workspace view, component ve
 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/868bef43-cd6b-431d-9862-da2468e5e846" />
 
-<!-- Issue Editing -->
+---
+
+#### Relevant Information
+
+<!-- Issue Title Editing -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/293fba44-0dc4-416e-91b8-322517dfbada" />
 
 <!-- Open in Browser -->
@@ -71,6 +97,10 @@ The extension consists of the following views — a workspace view, component ve
 
 <!-- Issue Priority -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/aafdb2cf-9bd1-40f0-a967-6fe2218ba2d1" />
+
+---
+
+#### Labels
 
 <!-- Edit Labels -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/fdd0e07f-a442-401b-be34-ad13d263c1dd" />
@@ -89,16 +119,32 @@ The extension consists of the following views — a workspace view, component ve
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/f9431341-564e-4b28-968a-1e9cde29e5d9" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/10ed04ce-7efd-44b5-96e0-25a2fbb49f53" />
 
+---
+
+#### Affected Entities
+
 <!-- Affected Entities -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1ae3971c-29a6-483e-8582-8897ca4017ef" />
+
+---
+
+#### Description
 
 <!-- Description -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/3754ac4a-4766-4068-b6f7-acf041c9b136" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/32a401d2-d707-4b05-99ef-29cde7ab7891" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1aa53b72-efe7-4008-a025-ca34c02ac3d2" />
 
+---
+
+#### Comments
+
 <!-- Comments -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/0b70da61-d573-4f11-a0f8-94844d67e1fc" />
+
+---
+
+#### Related Issues
 
 <!-- Related Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b6ab4994-4d46-46af-a0a6-7210ef238dc0" />
@@ -111,11 +157,23 @@ The extension consists of the following views — a workspace view, component ve
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/5b354142-e952-4973-9d1a-9ce23a2930dd" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/ab390491-9ad1-4cd8-bcbe-01b0739e8422" />
 
+---
+
+#### Assignments
+
 <!-- Assignments -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b32dc060-fefc-4028-8a83-854b265079f8" />
 
+---
+
+#### Artifacts
+
 <!-- Artifacts -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7e5b7d9d-da47-4664-a085-0bf09d1b270e" />
+
+---
+
+#### Templated Fields
 
 <!-- Estimated Effort -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/079e9d62-e183-44cc-a64b-52b8d3491fd1" />

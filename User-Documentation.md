@@ -103,13 +103,22 @@ The extension consists of the following views — a workspace view, component ve
 <!-- Related Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b6ab4994-4d46-46af-a0a6-7210ef238dc0" />
 
-<!-- Related Issues -->
+<!-- Edit Outgoing Relations -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/89297407-4620-4b8d-9ccc-4f316c58943f" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/349ce9ed-8ab8-4972-b78d-cb1c7dabe4af" />
+
+<!-- Add Outgoing Relations -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/5b354142-e952-4973-9d1a-9ce23a2930dd" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/ab390491-9ad1-4cd8-bcbe-01b0739e8422" />
 
 <!-- Assignments -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/b32dc060-fefc-4028-8a83-854b265079f8" />
 
 <!-- Artifacts -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7e5b7d9d-da47-4664-a085-0bf09d1b270e" />
 
 <!-- Estimated Effort -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/079e9d62-e183-44cc-a64b-52b8d3491fd1" />
 
 <!-- ... -->
 

@@ -1,4 +1,9 @@
+## User Documentation
+
 This is the user documentation of the Gropius Visual Studio Code extension.
+
+---
+
 ## Idea Behind The Gropius Extension
 
 In short, **Gropius** is a cross-component issue management system. It has been created to address the challenges of managing issues across interconnected components in modern software architectures, particularly microservices and component-based systems. Traditional issue management systems (IMSs) focus primarily on single-component problems and lack awareness of the architectural dependencies that can cause issues to propagate across different parts of a system. Gropius aims to fill this gap by providing a system capable of handling cross-component issues, enabling better traceability, communication, and resolution in complex software landscapes.
@@ -7,16 +12,18 @@ The concept behind Gropius has been explained in detail in this [paper](https://
 
 As for the **Gropius Visual Studio Code extension**, it has been created in order to seamlessly integrate cross-component issue management into the developer workflow by bringing Gropius functionalities directly into Visual Studio Code. Because of this reason, the extension literally extends the Gropius application, thus introducing the already existing Gropius functionality inside a well-known IDE. Simply said, the goal is to aid developers by removing the need of constantly switching between coding environment and browser.
 
+[🔝 Back to Top](#user-documentation)
+
+---
+
 ## Functionality
 
 As already stated, the aim of the extension is to bring the functionality already available in the browser application into Visual Studio Code. In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose and how to use them, also including images to make the explanations more intuitive and easier to understand.
 
 The extension consists of the following views — a workspace view, component versions view, component issues view, issue details view and project graphs.
 
-The extension consists of the following views — a workspace view, component versions view, component issues view, issue details view and project graphs.
-
 <details>
-<summary>🔹 Navigation Links</summary>
+<summary>📚 Click to expand Navigation Links</summary>
 
 - [Workspace View](#1-workspace-view)
 - [Component Versions View](#2-component-versions-view)
@@ -35,9 +42,11 @@ The extension consists of the following views — a workspace view, component ve
 
 </details>
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-### 1. Workspace View
+## 1. Workspace View
 
 As we already stated, Gropius is a **cross-component issue management system**, so it is also logical to say that it targets developers working on several components (with issues propagating in-between those components) at the same time. A handy functionality of Visual Studio Code is that developers can create and work inside **workspaces**. A workspace consists of different repositories, e.g., each of them implementing a different component of a system. This in turn defines the most important use-case for the Gropius extension — concurrent work on different components (opened inside the same workspace) and management of the issues that propagate between those components. Here, it is important to note that not all components necessarily originate from the same project.
 
@@ -56,16 +65,18 @@ Then, we can add additional folders to our workspace.
 <!-- Add Folder To Workspace -->
 ![image](https://github.com/user-attachments/assets/a4075572-276a-4c67-a434-f1f298ebbef8)
 
-After having added the repositories we want to work on in our workspace, and having linked the appropriate projects and components using their respective Gropius IDs, we can now view all of them in a structued format.
+After having added the repositories we want to work on in our workspace, and having linked the appropriate projects and components using their respective Gropius IDs, we can now view all of them in a structured format.
 
 <!-- Workspace View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b84302a2-e362-4391-a831-eca25f09c65f" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-### 2. Component Versions View
+## 2. Component Versions View
 
-A thing to note is that, in Gropius, we do not directly work on components, but rather, we instead work on component versions. Inside the component versions view, we see a structure that lists all repositories currently opened in our workspace, the components affected by those repositories and also the component versions worked upon.
+A thing to note is that, in Gropius, we do not directly work on components, but rather, we instead work on component versions. Inside the Component Versions View, we see a structure that lists all repositories currently opened in our workspace, the components affected by those repositories, and the component versions worked upon.
 
 E.g., we have a component called _Order Management Service_. When we hover over it, we can see its respective description and learn that it is a service responsible for _processing and validating orders_. Furthermore, we can also learn that, currently, there is only one version of it affected by the corresponding repository opened so far, and that is _v2_. But, as already stated, we work inside a workspace that consists of different repositories. This is why we can also see the same component listed under the repository multi-component-root. There, the code opened affects two versions of the service, those being _v1_ and _v2_.
 
@@ -74,11 +85,12 @@ E.g., we have a component called _Order Management Service_. When we hover over 
 
 Gropius manages cross-component issues, so it would also be helpful to be able to view all issues affecting a component or a component version. Because of this, when clicking on a component or a component version, one can see all relevant issues in the following view.
 
+[🔝 Back to Top](#user-documentation)
 ---
 
-### 3. Component Issues View
+## 3. Component Issues View
 
-In this view, we all issues related to a given component or a component version are listed.
+In this view, all issues related to a given component or component version are listed.
 
 <!-- Component Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/dbcfdc7d-03bd-4b86-a3b1-2598354434de" />
@@ -88,17 +100,25 @@ Because in given situations, the number of issues can be overwhelming, we have a
 <!-- Search Bar -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/a3233f73-82c6-4a71-8f8e-55576992d7b8" />
 
-Furthermore, we have also added several options for filtering. One can look for issues depending on their status (e.g., Opened) or their type (e.g., Bug). The icon shown for each issue also signals this information, as well as whether it has incoming or outgoing relations, but we will go over this in the Issue Details View section. 
+Furthermore, we have also added several options for filtering. One can look for issues depending on their status (e.g., Opened) or their type (e.g., Bug).  
+The icon shown for each issue also signals this information, as well as whether it has incoming or outgoing relations, but we will go over this in the **Issue Details View** section.
 
 <!-- Filter -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/c96537ea-91a7-4b70-b752-7816fb62d0a9" />
 
-An important functionality that we have implemented is the option to create new issues. In the first page, one can define the title, template, type and state of an issue.
+---
+
+### Creating New Issues
+
+An important functionality that we have implemented is the option to create new issues.  
+In the first page, one can define the title, template, type, and state of an issue.
 
 <!-- Issue Creation - Page 1 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/91fc82f6-14c3-433e-b226-df2165fba21a" />
 
-In the second page, one can write the issue's description. As an added bonus, the description is written in Markdown format, so that one can highlight and structure information more easily. There is also an option to preview how the description would look when processed.
+In the second page, one can write the issue's description.  
+As an added bonus, the description is written in **Markdown format**, allowing highlighting and structuring information more easily.  
+There is also an option to preview how the description would look when processed.
 
 <!-- Issue Creation - Page 2 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7fcf5a8e-536b-4764-902a-ec9fa35a4158" />
@@ -108,67 +128,83 @@ In the final page, one only needs to estimate the effort, after which the issue 
 <!-- Issue Creation - Page 3 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/9b612407-853e-4f14-af53-010e24be8cfa" />
 
-Having created our issue, we can now view it in the list of issues. Keep in mind that the issue will affect the component or component version for which the issue list was initially loaded. In our ongoing example, this would be the _Order Management Service v2_.
+Having created our issue, we can now view it in the list of issues.  
+Keep in mind that the issue will affect the component or component version for which the issue list was initially loaded.  
+In our ongoing example, this would be the _Order Management Service v2_.
 
 <!-- Issue Creation - Issue Created -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/81d4ea50-99c5-4d72-a4f2-21c4f33850bd" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-### 4. Issue Details View
+## 4. Issue Details View
 
-After clicking on an issue from the list of issues, we can open its respective Issue Details view.
+After clicking on an issue from the list of issues, we can open its respective **Issue Details View**.
 
 <!-- Open Issue Details -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/030efe72-3b5f-45f9-aca3-acbf408bf621" />
 
-In this view, we can see all information relevant for the given issue, but also edit it. In our ongoing example, we will be handling the issue _Load Balancing and Horizontal Scaling_.
+In this view, we can see all information relevant for the given issue, but also edit it.  
+In our ongoing example, we will be handling the issue _Load Balancing and Horizontal Scaling_.
 
 <!-- Issue Details View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/868bef43-cd6b-431d-9862-da2468e5e846" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Relevant Information
+### Relevant Information
 
 First and foremost, we can edit the title of the issue.
 
 <!-- Issue Title Editing -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/293fba44-0dc4-416e-91b8-322517dfbada" />
 
-If needed, we can also open the relevant page of the issue in the Gropius browser application.
+If needed, we can also open the relevant page of the issue in the **Gropius browser application**.
 
 <!-- Open in Browser -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/f2ea73f5-aaee-42b2-b460-3db26015336b" />
 
-We can edit the type of the issue. Keep in mind that the type is represented by its own icon. _Load Balancing and Horizontal Scaling_ is currently set as a _Feature_.
+We can edit the **type** of the issue.  
+Keep in mind that the type is represented by its own icon.  
+_Load Balancing and Horizontal Scaling_ is currently set as a _Feature_.
 
 <!-- Issue Type -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/37c11d8b-802f-4cf3-8386-351415f375f4" />
 
-We can also edit the state of the issue. Keep in mind that the state is represented by its own color (e.g., green for _Open_, red for _Not planned_ or _Completed_).
+We can also edit the **state** of the issue.  
+The state is represented by a color:  
+- Green for _Open_,
+- Red for _Not Planned_ or _Completed_, etc.
 
 <!-- Issue State -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/c43661df-abda-464f-8570-7f6dd2a36848" />
 
-Furthermore, we can also set the priority of the issue. Currently, it is set to _High_.
+Additionally, we can set the **priority** of the issue.  
+Currently, it is set to _High_.
 
 <!-- Issue Priority -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/aafdb2cf-9bd1-40f0-a967-6fe2218ba2d1" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Labels
+### Labels
 
-In the following, we go over all functionality related to the labels.
+In this section, we handle functionality related to **labels**:
 
-If needed, one can edit and remove labels. Currently, Load Balancing and Horizontal Scaling has the labels _pretty hard_ and _2 people needed_.
+You can edit and remove labels.  
+Currently, _Load Balancing and Horizontal Scaling_ has the labels _pretty hard_ and _2 people needed_.
 
 <!-- Edit Labels -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/fdd0e07f-a442-401b-be34-ad13d263c1dd" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/70d0654d-d6a0-43b2-bada-760feb232837" />
 
-Or, alternatively, one can also search for and add new labels.
+You can also **search for and add new labels**.
 
 <!-- Search Labels -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/2ad1d5ff-f7cc-4bb3-bf9a-8059981d18a8" />
@@ -176,7 +212,7 @@ Or, alternatively, one can also search for and add new labels.
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7604d4dd-eac8-4ab7-9655-6c587420cff0" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/72fd2f54-4350-46b2-b86d-ca83c778576f" />
 
-We have also included the option to create new labels. Once can set a title, description and color for a label.
+Additionally, we support **creating new labels** — setting a title, description, and color.
 
 <!-- Create New Label -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/6150f6c9-ef11-45c7-80a5-33427148dbbb" />
@@ -185,25 +221,30 @@ We have also included the option to create new labels. Once can set a title, des
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/f9431341-564e-4b28-968a-1e9cde29e5d9" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/10ed04ce-7efd-44b5-96e0-25a2fbb49f53" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Affected Entities
+### Affected Entities
 
-We can also see all entities affected by the issue. In our ongoing example, _Load Balancing and Horizontal Scaling_ affects the project _Package Delivery System_, but also several component versions.
+We can also see all **entities affected** by the issue.  
+In our ongoing example, _Load Balancing and Horizontal Scaling_ affects the project _Package Delivery System_, as well as several component versions.
 
 <!-- Affected Entities -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1ae3971c-29a6-483e-8582-8897ca4017ef" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Description
+### Description
 
-As already stated, one can specify the description of an issue when creating it. This description can later also be edited at any given time, even after the issue has already beed created. In case the description is too long, one cas expand it by clicking on _Show more_.
+You can specify or edit the **description** of an issue at any time.
 
 <!-- Description View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/3754ac4a-4766-4068-b6f7-acf041c9b136" />
 
-When editing the description, it is loaded in a big window to the right. If needed, one can also preview the description. This is especially useful if one is writing the description in Markdown format.
+When editing, the description is loaded in a larger window on the right, with support for Markdown and Preview.
 
 <!-- Description Edit -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/32a401d2-d707-4b05-99ef-29cde7ab7891" />
@@ -211,69 +252,100 @@ When editing the description, it is loaded in a big window to the right. If need
 <!-- Description Preview -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1aa53b72-efe7-4008-a025-ca34c02ac3d2" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Comments
+### Comments
 
-We can also view all comments related to the issue.
+You can view all **comments** related to the issue.
 
 <!-- Comments -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/0b70da61-d573-4f11-a0f8-94844d67e1fc" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Related Issues
+### Related Issues
 
-Another handy utility of the Issue Details view is that one can also follow up and edit all related issues. An issue can have either outgoing relations or incoming relations. Furthermore, each outgoing or incoming relation can have its own type. As an example, for our currently opened issue _Load Balancing and Horizontal Scaling_, _Bad Code Quality_ is specified as a _Duplicate_.
+One can follow and edit all **related issues**:
+
+An issue can have **outgoing relations** (defined here) and **incoming relations** (defined by other issues).
 
 <!-- Related Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b6ab4994-4d46-46af-a0a6-7210ef238dc0" />
 
-For each issue, we can edit its outgoing relations. This would include editing the relation type, removing already existing outgoing relations or adding and specifying new ones. As for the incoming relations, they are defined by the respective origin issues.
-
-In the following, it is shown how to change the relation type of a listed outgoing relation.
+Editing outgoing relations is possible — including changing relation types or removing/adding relations:
 
 <!-- Edit Outgoing Relations -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/89297407-4620-4b8d-9ccc-4f316c58943f" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/349ce9ed-8ab8-4972-b78d-cb1c7dabe4af" />
 
-If needed, we can also add new outgoing relations. This requires choosing the appropriate issue (as an outgoing reletation), as well as the relation type (e.g., _Duplicate_, _Part of_ or _Depends on_).
+Adding new outgoing relations:
 
 <!-- Add Outgoing Relations -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/5b354142-e952-4973-9d1a-9ce23a2930dd" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/ab390491-9ad1-4cd8-bcbe-01b0739e8422" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Assignments
+### Assignments
 
-One can also view whether different users are assigned to the given issue. In our example, only the _System-Admin_ has been assigned with dealing with the aforementioned _Load Balancing and Horizontal Scaling_.
+You can view **who is assigned** to the issue.
 
 <!-- Assignments -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b32dc060-fefc-4028-8a83-854b265079f8" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Artifacts
+### Artifacts
 
-Another neat functionality of the extension are artifacts. These are basically code or text snippets related to an issue that one can link and view at any given time. As an example, as an artifact, we could link the exact function from where our issue originates.
+Artifacts are code or text snippets related to the issue.
 
 <!-- Artifacts -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7e5b7d9d-da47-4664-a085-0bf09d1b270e" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-#### Templated Fields
+### Templated Fields
 
-Templated fields and additional pieces of information that help specify an issue. Thei are defined in the browser application and viewed here.
+These are customizable fields that define additional structured information for an issue.
 
 <!-- Estimated Effort -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/079e9d62-e183-44cc-a64b-52b8d3491fd1" />
 
+[🔝 Back to Top](#user-documentation)
+
 ---
 
-### 5. Project Graphs
+## 5. Project Graphs
 
+Gropius also allows visualizing entire project architectures using **interactive graphs**:
+
+<!-- Project Graphs -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/806e8edd-9631-438d-aeca-48f6c3910cf8" />
 
+<!-- Full Project Graph -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7153831f-40d1-490f-b3fa-725b2ae53054" />
+
+[🔝 Back to Top](#user-documentation)
+
+---
+
+## Thank You!
+
+Thank you for using the **Gropius Visual Studio Code Extension**! 🚀  
+We hope this tool helps make your cross-component issue management easier, faster, and more efficient.
+
+For feedback, questions, or contributions, feel free to reach out via [Gropius GitHub](https://github.com/ccims) or open an issue in the [extension repository](https://github.com/ccims/gropius-vsc).
+
+Happy coding! 👩‍💻👨‍💻
+
+---

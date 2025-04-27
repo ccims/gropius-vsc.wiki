@@ -90,10 +90,18 @@ The extension consists of the following views — a workspace view, component ve
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/10ed04ce-7efd-44b5-96e0-25a2fbb49f53" />
 
 <!-- Affected Entities -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/1ae3971c-29a6-483e-8582-8897ca4017ef" />
 
 <!-- Description -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/3754ac4a-4766-4068-b6f7-acf041c9b136" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/32a401d2-d707-4b05-99ef-29cde7ab7891" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/1aa53b72-efe7-4008-a025-ca34c02ac3d2" />
 
 <!-- Comments -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/0b70da61-d573-4f11-a0f8-94844d67e1fc" />
+
+<!-- Related Issues -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/b6ab4994-4d46-46af-a0a6-7210ef238dc0" />
 
 <!-- Related Issues -->
 

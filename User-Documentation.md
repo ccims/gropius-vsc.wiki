@@ -117,25 +117,41 @@ Having created our issue, we can now view it in the list of issues. Keep in mind
 
 ### 4. Issue Details View
 
+After clicking on an issue from the list of issues, we can open its respective Issue Details view.
+
+<!-- Open Issue Details -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/030efe72-3b5f-45f9-aca3-acbf408bf621" />
 
+In this view, we can see all information relevant for the given issue, but also edit it. In our ongoing example, we will be handling the issue _Load Balancing and Horizontal Scaling_.
+
+<!-- Issue Details View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/868bef43-cd6b-431d-9862-da2468e5e846" />
 
 ---
 
 #### Relevant Information
 
+First and foremost, we can edit the title of the issue.
+
 <!-- Issue Title Editing -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/293fba44-0dc4-416e-91b8-322517dfbada" />
+
+If needed, we can also open the relevant page of the issue in the Gropius browser application.
 
 <!-- Open in Browser -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/f2ea73f5-aaee-42b2-b460-3db26015336b" />
 
+We can edit the type of the issue. Keep in mind that the type is represented by its own icon. _Load Balancing and Horizontal Scaling_ is currently set as a _Feature_.
+
 <!-- Issue Type -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/37c11d8b-802f-4cf3-8386-351415f375f4" />
 
+We can also edit the state of the issue. Keep in mind that the state is represented by its own color (e.g., green for _Open_, red for _Not planned_ or _Completed_).
+
 <!-- Issue State -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/c43661df-abda-464f-8570-7f6dd2a36848" />
+
+Furthermore, we can also set the priority of the issue. Currently, it is set to _High_.
 
 <!-- Issue Priority -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/aafdb2cf-9bd1-40f0-a967-6fe2218ba2d1" />
@@ -144,15 +160,23 @@ Having created our issue, we can now view it in the list of issues. Keep in mind
 
 #### Labels
 
+In the following, we go over all functionality related to the labels.
+
+If needed, one can edit and remove labels. Currently, Load Balancing and Horizontal Scaling has the labels _pretty hard_ and _2 people needed_.
+
 <!-- Edit Labels -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/fdd0e07f-a442-401b-be34-ad13d263c1dd" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/70d0654d-d6a0-43b2-bada-760feb232837" />
+
+Or, alternatively, one can also search for and add new labels.
 
 <!-- Search Labels -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/2ad1d5ff-f7cc-4bb3-bf9a-8059981d18a8" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/8e1ba458-466a-4a78-9cc8-41f5c28dd1a6" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7604d4dd-eac8-4ab7-9655-6c587420cff0" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/72fd2f54-4350-46b2-b86d-ca83c778576f" />
+
+We have also included the option to create new labels. Once can set a title, description and color for a label.
 
 <!-- Create New Label -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/6150f6c9-ef11-45c7-80a5-33427148dbbb" />
@@ -165,6 +189,8 @@ Having created our issue, we can now view it in the list of issues. Keep in mind
 
 #### Affected Entities
 
+We can also see all entities affected by the issue. In our ongoing example, _Load Balancing and Horizontal Scaling_ affects the project _Package Delivery System_, but also several component versions.
+
 <!-- Affected Entities -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1ae3971c-29a6-483e-8582-8897ca4017ef" />
 
@@ -172,14 +198,24 @@ Having created our issue, we can now view it in the list of issues. Keep in mind
 
 #### Description
 
-<!-- Description -->
+As already stated, one can specify the description of an issue when creating it. This description can later also be edited at any given time, even after the issue has already beed created. In case the description is too long, one cas expand it by clicking on _Show more_.
+
+<!-- Description View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/3754ac4a-4766-4068-b6f7-acf041c9b136" />
+
+When editing the description, it is loaded in a big window to the right. If needed, one can also preview the description. This is especially useful if one is writing the description in Markdown format.
+
+<!-- Description Edit -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/32a401d2-d707-4b05-99ef-29cde7ab7891" />
+
+<!-- Description Preview -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1aa53b72-efe7-4008-a025-ca34c02ac3d2" />
 
 ---
 
 #### Comments
+
+We can also view all comments related to the issue.
 
 <!-- Comments -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/0b70da61-d573-4f11-a0f8-94844d67e1fc" />
@@ -187,6 +223,8 @@ Having created our issue, we can now view it in the list of issues. Keep in mind
 ---
 
 #### Related Issues
+
+Another handy utility of the Issue Details view is that one can also follow up and edit all related issues. An issue can have either outgoing relations or incoming relations. Furthermore, each outgoing or incoming relation can have its own type. As an example, for our currently opened issue _Load Balancing and Horizontal Scaling_, _Bad Code Quality_ is specified as a _Duplicate_.
 
 <!-- Related Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b6ab4994-4d46-46af-a0a6-7210ef238dc0" />

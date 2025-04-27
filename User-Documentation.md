@@ -39,12 +39,20 @@ The extension consists of the following views — a workspace view, component ve
 
 ### 1. Workspace View
 
+As we already stated, Gropius is a **cross-component issue management system**, so it is also logical to say that it targets developers working on several components (with issues propagating in-between those components) at the same time. A handy functionality of Visual Studio Code is that developers can create and work inside **workspaces**. A workspace consists of different repositories, e.g., each of them implementing a different component of a system. This in turn defines the most important use-case for the Gropius extension — concurrent work on different components (opened inside the same workspace) and management of the issues that propagate between those components. Here, it is important to note that not all components necessarily originate from the same project.
+
+So, in order to begin managing cross-component issues, we first need to define our workspace, import the projects and components that we plan to work on and then link them with their corresponding Gropius IDs.
+
+<!-- Workspace Configuration -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7ff77750-22da-40b5-b6f3-57a3b235152a" />
 
+<!-- Open Folder -->
 ![image](https://github.com/user-attachments/assets/7c95b6b5-9494-4c92-8db8-748706777da4)
 
+<!-- Add Folder To Workspace -->
 ![image](https://github.com/user-attachments/assets/a4075572-276a-4c67-a434-f1f298ebbef8)
 
+<!-- Workspace View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b84302a2-e362-4391-a831-eca25f09c65f" />
 
 ---

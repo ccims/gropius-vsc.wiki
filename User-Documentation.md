@@ -78,23 +78,37 @@ Gropius manages cross-component issues, so it would also be helpful to be able t
 
 ### 3. Component Issues View
 
+In this view, we all issues related to a given component or a component version are listed.
+
 <!-- Component Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/dbcfdc7d-03bd-4b86-a3b1-2598354434de" />
+
+Because in given situations, the number of issues can be overwhelming, we have added a search bar with which to look for a specific issue.
 
 <!-- Search Bar -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/a3233f73-82c6-4a71-8f8e-55576992d7b8" />
 
+Furthermore, we have also added several options for filtering. One can look for issues depending on their status (e.g., Opened) or their type (e.g., Bug). The icon shown for each issue also signals this information, as well as whether it has incoming or outgoing relations, but we will go over this in the Issue Details View section. 
+
 <!-- Filter -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/c96537ea-91a7-4b70-b752-7816fb62d0a9" />
+
+An important functionality that we have implemented is the option to create new issues. In the first page, one can define the title, template, type and state of an issue.
 
 <!-- Issue Creation - Page 1 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/91fc82f6-14c3-433e-b226-df2165fba21a" />
 
+In the second page, one can write the issue's description. As an added bonus, the description is written in Markdown format, so that one can highlight and structure information more easily. There is also an option to preview how the description would look when processed.
+
 <!-- Issue Creation - Page 2 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7fcf5a8e-536b-4764-902a-ec9fa35a4158" />
 
+In the final page, one only needs to estimate the effort, after which the issue can be created.
+
 <!-- Issue Creation - Page 3 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/9b612407-853e-4f14-af53-010e24be8cfa" />
+
+Having created our issue, we can now view it in the list of issues. Keep in mind that the issue will affect the component or component version for which the issue list was initially loaded. In our ongoing example, this would be the _Order Management Service v2_.
 
 <!-- Issue Creation - Issue Created -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/81d4ea50-99c5-4d72-a4f2-21c4f33850bd" />

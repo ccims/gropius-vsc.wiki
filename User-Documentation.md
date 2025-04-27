@@ -15,10 +15,39 @@ The extension consists of the following views — a workspace view, component ve
 
 ### 1. Workspace View
 
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7ff77750-22da-40b5-b6f3-57a3b235152a" />
+
+![image](https://github.com/user-attachments/assets/7c95b6b5-9494-4c92-8db8-748706777da4)
+
+![image](https://github.com/user-attachments/assets/a4075572-276a-4c67-a434-f1f298ebbef8)
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/b84302a2-e362-4391-a831-eca25f09c65f" />
+
 ### 2. Component Versions View
 
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/4776fcc4-e4c8-43aa-ae40-4985d88e3d0e" />
+
 ### 3. Component Issues View
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/dbcfdc7d-03bd-4b86-a3b1-2598354434de" />
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/a3233f73-82c6-4a71-8f8e-55576992d7b8" />
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/c96537ea-91a7-4b70-b752-7816fb62d0a9" />
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/91fc82f6-14c3-433e-b226-df2165fba21a" />
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7fcf5a8e-536b-4764-902a-ec9fa35a4158" />
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/9b612407-853e-4f14-af53-010e24be8cfa" />
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/81d4ea50-99c5-4d72-a4f2-21c4f33850bd" />
+
+
 
 ### 4. Issue Details View
 
 ### 5. Project Graphs
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/806e8edd-9631-438d-aeca-48f6c3910cf8" />
+

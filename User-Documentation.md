@@ -8,3 +8,17 @@ The concept behind Gropius has been explained in detail in this [paper](https://
 As for the **Gropius Visual Studio Code extension**, it has been created in order to seamlessly integrate cross-component issue management into the developer workflow by bringing Gropius functionalities directly into Visual Studio Code. Because of this reason, the extension literally extends the Gropius application, thus introducing the already existing Gropius functionality inside a well-known IDE. Simply said, the goal is to aid developers by removing the need of constantly switching between coding environment and browser.
 
 ## Functionality
+
+As already stated, the aim of the extension is to bring the functionality already available in the browser application into Visual Studio Code. In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose, how they are implemented in the browser application, and what their respective counterpart looks like in the extension. We describe each usage scenario in detail and include images to make the explanations more intuitive and easier to understand.
+
+The extension consists of the following views — a workspace view, component versions view, component issues view, issue details view and project graphs.
+
+### 1. Workspace View
+
+### 2. Component Versions View
+
+### 3. Component Issues View
+
+### 4. Issue Details View
+
+### 5. Project Graphs

@@ -13,6 +13,8 @@ As already stated, the aim of the extension is to bring the functionality alread
 
 The extension consists of the following views — a workspace view, component versions view, component issues view, issue details view and project graphs.
 
+---
+
 ### 1. Workspace View
 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7ff77750-22da-40b5-b6f3-57a3b235152a" />
@@ -23,9 +25,13 @@ The extension consists of the following views — a workspace view, component ve
 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b84302a2-e362-4391-a831-eca25f09c65f" />
 
+---
+
 ### 2. Component Versions View
 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/4776fcc4-e4c8-43aa-ae40-4985d88e3d0e" />
+
+---
 
 ### 3. Component Issues View
 
@@ -43,11 +49,66 @@ The extension consists of the following views — a workspace view, component ve
 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/81d4ea50-99c5-4d72-a4f2-21c4f33850bd" />
 
-
+---
 
 ### 4. Issue Details View
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/030efe72-3b5f-45f9-aca3-acbf408bf621" />
+
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/868bef43-cd6b-431d-9862-da2468e5e846" />
+
+<!-- Issue Editing -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/293fba44-0dc4-416e-91b8-322517dfbada" />
+
+<!-- Open in Browser -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/f2ea73f5-aaee-42b2-b460-3db26015336b" />
+
+<!-- Issue Type -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/37c11d8b-802f-4cf3-8386-351415f375f4" />
+
+<!-- Issue State -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/c43661df-abda-464f-8570-7f6dd2a36848" />
+
+<!-- Issue Priority -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/aafdb2cf-9bd1-40f0-a967-6fe2218ba2d1" />
+
+<!-- Edit Labels -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/fdd0e07f-a442-401b-be34-ad13d263c1dd" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/70d0654d-d6a0-43b2-bada-760feb232837" />
+
+<!-- Search Labels -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/2ad1d5ff-f7cc-4bb3-bf9a-8059981d18a8" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/8e1ba458-466a-4a78-9cc8-41f5c28dd1a6" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7604d4dd-eac8-4ab7-9655-6c587420cff0" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/72fd2f54-4350-46b2-b86d-ca83c778576f" />
+
+<!-- Create New Label -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/6150f6c9-ef11-45c7-80a5-33427148dbbb" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/67fe4d9d-a041-4e50-abb8-5929425e8b49" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/b18c826a-6f7b-4fad-925f-8c017879ff3c" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/f9431341-564e-4b28-968a-1e9cde29e5d9" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/10ed04ce-7efd-44b5-96e0-25a2fbb49f53" />
+
+<!-- Affected Entities -->
+
+<!-- Description -->
+
+<!-- Comments -->
+
+<!-- Related Issues -->
+
+<!-- Assignments -->
+
+<!-- Artifacts -->
+
+<!-- Estimated Effort -->
+
+<!-- ... -->
+
+---
 
 ### 5. Project Graphs
 
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/806e8edd-9631-438d-aeca-48f6c3910cf8" />
 
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7153831f-40d1-490f-b3fa-725b2ae53054" />

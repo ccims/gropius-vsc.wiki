@@ -126,26 +126,31 @@ E.g., we have a component called _Order Management Service_. When we hover over 
 <!-- Component Versions -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/4776fcc4-e4c8-43aa-ae40-4985d88e3d0e" />
 
-Gropius manages cross-component issues, so it would also be helpful to be able to view all issues affecting a component or a component version. Because of this, when clicking on a component or a component version, one can see all relevant issues in the following view.
+Gropius manages cross-component issues, so when clicking on a component or a component version, one can see all relevant issues in the following view.
 
 [🔝 Back to Top](#user-documentation)
 ---
 
 ## 3. Component Issues View
 
-In this view, all issues related to a given component or component version are listed.
+In this view, all issues related to a given component or component version are listed. When selecting in the Component Versions View, your selection affects which issues are displayed:
+
+* Clicking on a component name is the same as selecting the first version tag: all issues related to that component are shown.
+* Clicking on any specific version tag also shows all component issues initially.
+* To see only issues affecting a particular version, use the "V" filter button in the filter toolbar - this version filter narrows the list to show only issues that affect the specifically selected component version.
+
+This filtering mechanism allows you to toggle between viewing all component issues and just those affecting a specific version.
 
 <!-- Component Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/dbcfdc7d-03bd-4b86-a3b1-2598354434de" />
 
-Because in given situations, the number of issues can be overwhelming, we have added a search bar with which to look for a specific issue.
+The search bar allows us to search for a specific issue.
 
 <!-- Search Bar -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/a3233f73-82c6-4a71-8f8e-55576992d7b8" />
 
-Furthermore, we have also added several options for filtering. One can look for issues depending on their status (e.g., Opened) or their type (e.g., Bug).  
-The icon shown for each issue also signals this information, as well as whether it has incoming or outgoing relations, but we will go over this in the **Issue Details View** section.
-
+Furthermore, we have also added several options for filtering. One can look for issues depending on their status (e.g., Open) or their type (e.g., Bug).  
+The icon shown for each issue also signals this information, as well as whether it has incoming or outgoing relations.
 <!-- Filter -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/c96537ea-91a7-4b70-b752-7816fb62d0a9" />
 

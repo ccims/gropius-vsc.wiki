@@ -129,6 +129,7 @@ E.g., we have a component called _Order Management Service_. When we hover over 
 Gropius manages cross-component issues, so when clicking on a component or a component version, one can see all relevant issues in the following view.
 
 [🔝 Back to Top](#user-documentation)
+
 ---
 
 ## 3. Component Issues View

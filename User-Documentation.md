@@ -266,10 +266,21 @@ Additionally, you can **create new labels** — set a title, description, and co
 
 ### Affected Entities
 
-We can also see all **entities affected** by the issue. In our ongoing example, _Load Balancing and Horizontal Scaling_ affects the project _Package Delivery System_, as well as several component versions. Affected entities can also be removed for the issue through the extension.
+We can also see all **entities affected** by the issue. In our ongoing example, _Load Balancing and Horizontal Scaling_ affects the project _Package Delivery System_, as well as several component versions.
 
 <!-- Affected Entities -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1ae3971c-29a6-483e-8582-8897ca4017ef" />
+
+Affected entities can also be removed for the issue through the extension.
+
+<!-- Affected Entities - Remove -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/fc0f3309-24ed-4fcd-be16-cf9980f021fb" />
+
+Furthermore, new affected entities can be added.
+
+<!-- Affected Entities - Add New -->
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/36a72285-9f2f-4c74-ba08-083ed463d810" />
+<img width="1280" alt="image" src="https://github.com/user-attachments/assets/973b487a-0ee1-4f14-a022-34f748aa3450" />
 
 [🔝 Back to Top](#user-documentation)
 

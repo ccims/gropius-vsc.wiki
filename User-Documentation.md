@@ -1,6 +1,6 @@
 ## User Documentation
 
-This is the user documentation of the Gropius Visual Studio Code extension.
+This is the user documentation of the Gropius Visual Studio Code extension. To begin using the extension, first configure your workspace mapping by following the instructions in the [Mapping Folders to Component Versions](#mapping-folders-to-component-versions) section, which will connect your local workspace to the Gropius components and enable all cross-component issue management features.
 
 ---
 ## About Gropius

@@ -341,10 +341,42 @@ You can view **who is assigned** to the issue. New assignments can be created, c
 
 ### Artifacts
 
-Artifacts are code or text snippets related to the issue.
+Artifacts in Gropius are segments of code that are affected by or related to issues. A single piece of code can be associated with multiple issues, providing traceability between code and the issues that affect it.
 
-<!-- Artifacts -->
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7e5b7d9d-da47-4664-a085-0bf09d1b270e" />
+**Visual Indicators**
+* Open issues' artifacts are always highlighted with an icon in the editor, regardless of whether the issue is currently selected in the extension
+* For issues in other states (e.g., completed, closed), artifacts are only highlighted when the corresponding issue is opened in the Issue Details view
+* The highlighting is done using the issue icon for the first and the last line of the code block. If a line is highlighted more than once, a number appears next to it indicating the number of relevant artifacts.
+
+
+![image](https://github.com/user-attachments/assets/3ba61806-466c-4698-906c-b239c7e7edb8)
+
+To **create an artifact directly for the currently selected issue**:
+
+1. Open the corresponding file in the editor
+2. Select the relevant code with your mouse
+3. Click the "Create" button in the issue's Artifact section
+4. You'll be prompted to select:
+* The trackable entity (project or component) that the artifact is related to
+* The artifact template
+* Optionally, to write a description for the artifact
+
+**Note:** If you're not prompted for one of these options, it means there's only one possible choice available. Once everything is selected, the artifact will be created for the issue that's currently open in the Issue Details view.
+
+![image](https://github.com/user-attachments/assets/81f3c658-e443-4707-bab3-e0008fa373c8)
+
+You can also **create artifacts that aren't initially attached to any issue**:
+
+1. Open the file in the editor
+2. Select the relevant code with your mouse
+3. Right-click and select "Create Standalone Artifact"
+4. You'll be prompted for the same information as when creating artifacts for an issue
+
+These standalone artifacts can later be added to issues as needed.
+
+![image](https://github.com/user-attachments/assets/f88552ad-43b4-4ce0-aacd-028174ad0908)
+
+You can **add existing artifacts** to an issue through the Issue Details view: In the Artifacts section, click the "Add" button. Only relevant artifacts will be shown in the selection list - those with trackable components that the issue affects. Relevant standalone artifacts will also appear in this list. Select the artifact(s) you want to add.
 
 [🔝 Back to Top](#user-documentation)
 

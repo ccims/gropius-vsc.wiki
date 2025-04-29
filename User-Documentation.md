@@ -172,7 +172,7 @@ In the third tab, values for the templated fields can be filled in - what is to 
 <!-- Issue Creation - Page 3 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/9b612407-853e-4f14-af53-010e24be8cfa" />
 
-Having created our issue, we can now view it in the list of issues. Keep in mind that the issue is created for the component currently selected in the Component Versions View. If you have selected a version, the issue will be created for the corresponding component.
+Having created the issue, we can now view it in the list of issues. Keep in mind that the issue is created for the component currently selected in the Component Versions View. If you have selected a version, the issue will be created for the corresponding component.
 In our ongoing example, this would be the _Order Management Service_.
 
 <!-- Issue Creation - Issue Created -->
@@ -189,8 +189,7 @@ After clicking on an issue from the list of issues, we can open its respective *
 <!-- Open Issue Details -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/030efe72-3b5f-45f9-aca3-acbf408bf621" />
 
-In this view, we can see all information relevant for the given issue, but also edit it.  
-In our ongoing example, we will be handling the issue _Load Balancing and Horizontal Scaling_.
+In this view, we can see all information relevant for the given issue, but also edit it. In this example, we will look at an issue called _Load Balancing and Horizontal Scaling_.
 
 <!-- Issue Details View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/868bef43-cd6b-431d-9862-da2468e5e846" />
@@ -201,33 +200,29 @@ In our ongoing example, we will be handling the issue _Load Balancing and Horizo
 
 ### Relevant Information
 
-First and foremost, we can edit the title of the issue.
+The title of the issue can be edited.
 
 <!-- Issue Title Editing -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/293fba44-0dc4-416e-91b8-322517dfbada" />
 
-If needed, we can also open the relevant page of the issue in the **Gropius browser application**.
+The relevant page of the issue can be opened in the **Gropius browser application**.
 
 <!-- Open in Browser -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/f2ea73f5-aaee-42b2-b460-3db26015336b" />
 
 We can edit the **type** of the issue.  
-Keep in mind that the type is represented by its own icon.  
-_Load Balancing and Horizontal Scaling_ is currently set as a _Feature_.
 
 <!-- Issue Type -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/37c11d8b-802f-4cf3-8386-351415f375f4" />
 
-We can also edit the **state** of the issue.  
-The state is represented by a color:  
+We can also edit the **state** of the issue. The state is represented by a color:  
 - Green for _Open_,
 - Red for _Not Planned_ or _Completed_, etc.
 
 <!-- Issue State -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/c43661df-abda-464f-8570-7f6dd2a36848" />
 
-Additionally, we can set the **priority** of the issue.  
-Currently, it is set to _High_.
+Additionally, we can set the **priority** of the issue. Currently, it is set to _High_.
 
 <!-- Issue Priority -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/aafdb2cf-9bd1-40f0-a967-6fe2218ba2d1" />
@@ -255,7 +250,7 @@ You can also **search for and add new labels**.
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7604d4dd-eac8-4ab7-9655-6c587420cff0" />
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/72fd2f54-4350-46b2-b86d-ca83c778576f" />
 
-Additionally, we support **creating new labels** — setting a title, description, and color.
+Additionally, you can **create new labels** — set a title, description, and color.
 
 <!-- Create New Label -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/6150f6c9-ef11-45c7-80a5-33427148dbbb" />

@@ -149,8 +149,7 @@ The search bar allows us to search for a specific issue.
 <!-- Search Bar -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/a3233f73-82c6-4a71-8f8e-55576992d7b8" />
 
-Furthermore, we have also added several options for filtering. One can look for issues depending on their status (e.g., Open) or their type (e.g., Bug).  
-The icon shown for each issue also signals this information, as well as whether it has incoming or outgoing relations.
+Multiple filtering options exist. One can look for issues depending on their status (e.g., Open) or their type (e.g., Bug). The issues can also be ordered alphabetically. The icon shown for each issue in the list of issues signals about the status and type, as well as whether it has incoming or outgoing relations.
 <!-- Filter -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/c96537ea-91a7-4b70-b752-7816fb62d0a9" />
 

@@ -352,7 +352,7 @@ Artifacts are code or text snippets related to the issue.
 
 ### Templated Fields
 
-These are customizable fields that define additional structured information for an issue.
+These are customizable fields that depend on the issue template and define additional information for an issue. An example is _Estimated Effort_ - in the previous example, where an issue was created, we selected the value of the templated field _Estimated Effort_.
 
 <!-- Estimated Effort -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/079e9d62-e183-44cc-a64b-52b8d3491fd1" />

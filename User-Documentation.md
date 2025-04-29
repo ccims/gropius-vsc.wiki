@@ -157,27 +157,23 @@ Multiple filtering options exist. One can look for issues depending on their sta
 
 ### Creating New Issues
 
-An important functionality that we have implemented is the option to create new issues.  
-In the first page, one can define the title, template, type, and state of an issue.
+New issues can be created as shown in the following image. In the first tab, one can define the title, template, type, and state of an issue. Required fields are indicated.
 
 <!-- Issue Creation - Page 1 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/91fc82f6-14c3-433e-b226-df2165fba21a" />
 
-In the second page, one can write the issue's description.  
-As an added bonus, the description is written in **Markdown format**, allowing highlighting and structuring information more easily.  
-There is also an option to preview how the description would look when processed.
+In the second tab, one can write the issue's description. The description can be written in **Markdown format**, allowing highlighting and structuring information more easily. There is also an option to preview how the description would look when processed.
 
 <!-- Issue Creation - Page 2 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7fcf5a8e-536b-4764-902a-ec9fa35a4158" />
 
-In the final page, one only needs to estimate the effort, after which the issue can be created.
+In the third tab, values for the templated fields can be filled in - what is to be filled in depends on the issue template. In the following example the estimated effort can be selected. 
 
 <!-- Issue Creation - Page 3 -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/9b612407-853e-4f14-af53-010e24be8cfa" />
 
-Having created our issue, we can now view it in the list of issues.  
-Keep in mind that the issue will affect the component or component version for which the issue list was initially loaded.  
-In our ongoing example, this would be the _Order Management Service v2_.
+Having created our issue, we can now view it in the list of issues. Keep in mind that the issue is created for the component currently selected in the Component Versions View. If you have selected a version, the issue will be created for the corresponding component.
+In our ongoing example, this would be the _Order Management Service_.
 
 <!-- Issue Creation - Issue Created -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/81d4ea50-99c5-4d72-a4f2-21c4f33850bd" />

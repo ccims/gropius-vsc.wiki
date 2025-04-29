@@ -38,8 +38,6 @@ The extension consists of the following views: component versions view, componen
 
 </details>
 
-[🔝 Back to Top](#user-documentation)
-
 ---
 
 ## 1. Workspace

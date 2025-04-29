@@ -34,7 +34,7 @@ The extension consists of the following views: component versions view, componen
   - [Assignments](#assignments)
   - [Artifacts](#artifacts)
   - [Templated Fields](#templated-fields)
-- [Workspace Graph and Issue Graph](#5-project-graphs)
+- [Workspace Graph and Issue Graph](#5-workspace-graph-and-issue-graph)
 
 </details>
 

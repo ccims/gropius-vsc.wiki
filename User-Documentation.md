@@ -378,6 +378,9 @@ These standalone artifacts can later be added to issues as needed.
 
 You can **add existing artifacts** to an issue through the Issue Details view: In the Artifacts section, click the "Add" button. Only relevant artifacts will be shown in the selection list - those with trackable components that the issue affects. Relevant standalone artifacts will also appear in this list. Select the artifact(s) you want to add.
 
+To **remove an artifact from an issue**: In the Issue Details view, find the artifact in the Artifacts section and xlick the "X" button next to the artifact. **Important: **This action only removes the association between the artifact and the issue - it **does not delete the artifact itself**. The artifact can be added again later if needed. 
+To permanently delete an artifact, you must use the Gropius browser interface.
+
 [🔝 Back to Top](#user-documentation)
 
 ---

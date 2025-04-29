@@ -15,13 +15,12 @@ The **Gropius Visual Studio Code extension** has been created in order to seamle
 
 ## Functionality
 
-As already stated, the aim of the extension is to bring the functionality already available in the browser application into Visual Studio Code. In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose and how to use them, also including images to make the explanations more intuitive and easier to understand.
-
-The extension consists of the following views: component versions view, component issues view, issue details view. It also includes a workspace graph and an issue graph.
+In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose and how to use them, also including images to make the explanations clearer. The extension consists of the following views: component versions view, component issues view and issue details view. It also includes a workspace graph and an issue graph.
 
 <details>
 <summary>📚 Click to expand Navigation Links</summary>
 
+- [Workspace](#1-workspace)
 - [Component Versions View](#2-component-versions-view)
 - [Component Issues View](#3-component-issues-view)
 - [Issue Details View](#4-issue-details-view)

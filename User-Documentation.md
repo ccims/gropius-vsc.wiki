@@ -354,8 +354,9 @@ Artifacts are code or text snippets related to the issue.
 
 These are customizable fields that depend on the issue template and define additional information for an issue. An example is _Estimated Effort_ - in the previous example, where an issue was created, we selected the value of the templated field _Estimated Effort_.
 
-<!-- Estimated Effort -->
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/079e9d62-e183-44cc-a64b-52b8d3491fd1" />
+<!-- Examples for Templated Fields -->
+![image](https://github.com/user-attachments/assets/8b0fb448-5484-4ff8-9a86-2ab287a8e807)
+
 
 [🔝 Back to Top](#user-documentation)
 

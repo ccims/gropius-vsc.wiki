@@ -399,13 +399,17 @@ These are customizable fields that depend on the issue template and define addit
 
 ## 5. Workspace Graph and Issue Graph
 
-Gropius also allows visualizing a graph for a workspace and using **interactive graphs**:
+While in the Browser UI we have a graph for a project, the extension allows visualizing a graph for a workspace and a graph for an issue and using **interactive graphs**. 
 
-<!-- Issue Graph -->
+**Workspace Graph:** displays all Gropius component versions that exist within your VSCode workspace. The workspace graph can be accessed via a button in the Component Versions View, allowing you to visualize the architectural landscape of your entire workspace at once.
+
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/806e8edd-9631-438d-aeca-48f6c3910cf8" />
 
-<!-- Workspace Graph -->
+**Issue Graph:** shows the relationships between the current issue and other connected entities in the Gropius system. The issue graph can be accessed through a button in the Issue Details View.
+
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7153831f-40d1-490f-b3fa-725b2ae53054" />
+
+Both graphs offer interactive functionality, allowing you to explore relationships, zoom in and out, and better understand the connections within your system.
 
 [🔝 Back to Top](#user-documentation)
 

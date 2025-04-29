@@ -3,16 +3,13 @@
 This is the user documentation of the Gropius Visual Studio Code extension.
 
 ---
+## About Gropius
+
+**Gropius** is a cross-component issue management system, which has been created to address the challenges of managing issues across interconnected components in modern software architectures, particularly microservices and component-based systems. Traditional issue management systems (IMSs) focus primarily on single-component problems and lack awareness of the architectural dependencies that can cause issues to propagate across different parts of a system. Gropius aims to fill this gap by providing a system capable of handling cross-component issues, enabling better traceability, communication, and resolution in complex software landscapes. The concept behind Gropius has been explained in detail in this [paper](https://link.springer.com/chapter/10.1007/978-3-031-33976-9_1), and its respective Git repository can be found [here](https://github.com/ccims/gropius).
 
 ## Idea Behind The Gropius Extension
 
-In short, **Gropius** is a cross-component issue management system. It has been created to address the challenges of managing issues across interconnected components in modern software architectures, particularly microservices and component-based systems. Traditional issue management systems (IMSs) focus primarily on single-component problems and lack awareness of the architectural dependencies that can cause issues to propagate across different parts of a system. Gropius aims to fill this gap by providing a system capable of handling cross-component issues, enabling better traceability, communication, and resolution in complex software landscapes.
-
-The concept behind Gropius has been explained in detail in this [paper](https://link.springer.com/chapter/10.1007/978-3-031-33976-9_1), and its respective Git repository can be found [here](https://github.com/ccims/gropius).
-
-As for the **Gropius Visual Studio Code extension**, it has been created in order to seamlessly integrate cross-component issue management into the developer workflow by bringing Gropius functionalities directly into Visual Studio Code. Because of this reason, the extension literally extends the Gropius application, thus introducing the already existing Gropius functionality inside a well-known IDE. Simply said, the goal is to aid developers by removing the need of constantly switching between coding environment and browser.
-
-[🔝 Back to Top](#user-documentation)
+The **Gropius Visual Studio Code extension** has been created in order to seamlessly integrate cross-component issue management into the developer workflow by bringing Gropius functionalities directly into Visual Studio Code. Because of this reason, the extension extends the Gropius application, thus introducing the already existing Gropius functionality inside a well-known IDE. Simply said, the goal is to aid developers by removing the need of constantly switching between coding environment and browser.
 
 ---
 
@@ -20,12 +17,11 @@ As for the **Gropius Visual Studio Code extension**, it has been created in orde
 
 As already stated, the aim of the extension is to bring the functionality already available in the browser application into Visual Studio Code. In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose and how to use them, also including images to make the explanations more intuitive and easier to understand.
 
-The extension consists of the following views — a workspace view, component versions view, component issues view, issue details view and project graphs.
+The extension consists of the following views: component versions view, component issues view, issue details view. It also includes a workspace graph and an issue graph.
 
 <details>
 <summary>📚 Click to expand Navigation Links</summary>
 
-- [Workspace View](#1-workspace-view)
 - [Component Versions View](#2-component-versions-view)
 - [Component Issues View](#3-component-issues-view)
 - [Issue Details View](#4-issue-details-view)
@@ -46,11 +42,11 @@ The extension consists of the following views — a workspace view, component ve
 
 ---
 
-## 1. Workspace View
+## 1. Workspace
 
-As we already stated, Gropius is a **cross-component issue management system**, so it is also logical to say that it targets developers working on several components (with issues propagating in-between those components) at the same time. A handy functionality of Visual Studio Code is that developers can create and work inside **workspaces**. A workspace consists of different repositories, e.g., each of them implementing a different component of a system. This in turn defines the most important use-case for the Gropius extension — concurrent work on different components (opened inside the same workspace) and management of the issues that propagate between those components. Here, it is important to note that not all components necessarily originate from the same project.
+As a **cross-component issue management system**, Gropius targets developers working on several components (with issues propagating in-between those components) at the same time. A handy functionality of Visual Studio Code is that developers can create and work inside **workspaces**. A workspace consists of one or more root folders, e.g., each of them implementing a different component of a system. This in turn defines the most important use-case for the Gropius extension — concurrent work on different components (opened inside the same workspace) and management of the issues that propagate between those components. Here, it is important to note that not all components necessarily originate from the same project.
 
-So, in order to begin managing cross-component issues, we first need to define our workspace, import the projects and components that we plan to work on and then link them with their corresponding Gropius IDs.
+The first step is to define our workspace, import the projects and components that we plan to work on and then map them to the corresponding component versions.
 
 <!-- Workspace Configuration -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7ff77750-22da-40b5-b6f3-57a3b235152a" />
@@ -65,7 +61,18 @@ Then, we can add additional folders to our workspace.
 <!-- Add Folder To Workspace -->
 ![image](https://github.com/user-attachments/assets/a4075572-276a-4c67-a434-f1f298ebbef8)
 
-After having added the repositories we want to work on in our workspace, and having linked the appropriate projects and components using their respective Gropius IDs, we can now view all of them in a structured format.
+### Mapping Folders to Component Versions
+The Gropius extension requires a mapping configuration for each workspace root folder to connect your local development environment with the Gropius issue management system. This mapping establishes which folders in your workspace correspond to which component versions and components in Gropius.
+
+#### Configuration Structure
+For each workspace root folder, you need to configure the **mapping of folders to Gropius component versions**: This mapping associates specific folders in your workspace with corresponding components in Gropius. The mapping doesn't need to cover every folder in your workspace (partial mapping is allowed). Mappings must not overlap to prevent ambiguity
+
+**Two Options for Mapping Components**: You have two distinct ways to map your folders to components:
+
+* **Option 1:** Direct Component Version Mapping: Map a folder directly to a specific component version using its component version ID
+This is the most precise mapping option as it targets an exact version.
+
+* **Option 2:** ComponentID + ProjectID Mapping: Map a folder to a component ID combined with a project ID. This automatically resolves to ALL component versions in the specified project that match the component. This is useful when you want to work with all versions of a component within a specific project.
 
 <!-- Workspace View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b84302a2-e362-4391-a831-eca25f09c65f" />

@@ -15,7 +15,7 @@ The **Gropius Visual Studio Code extension** has been created in order to seamle
 
 ## Functionality
 
-In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose and how to use them, also including images to make the explanations clearer. The extension consists of the following views: component versions view, component issues view and issue details view. It also includes a workspace graph and an issue graph.
+In this section, we go through all the parts that make up the VS Code extension. For each view and its individual functionality blocks, we explain their purpose and how to use them, including images to make the explanations clearer. The extension consists of the following views: component versions view, component issues view and issue details view. It also includes a workspace graph and an issue graph.
 
 <details>
 <summary>📚 Click to expand Navigation Links</summary>
@@ -41,7 +41,7 @@ In this section, we go through all the parts that make up the VS Code extension.
 
 ## 1. Workspace
 
-As a **cross-component issue management system**, Gropius targets developers working on several components (with issues propagating in-between those components) at the same time. A handy functionality of Visual Studio Code is that developers can create and work inside **workspaces**. A workspace consists of one or more root folders, e.g., each of them implementing a different component of a system. This in turn defines the most important use-case for the Gropius extension — concurrent work on different components (opened inside the same workspace) and management of the issues that propagate between those components. Here, it is important to note that not all components necessarily originate from the same project.
+Gropius targets developers working on several components (with issues propagating in-between those components) at the same time. A handy functionality of Visual Studio Code is that developers can create and work inside **workspaces**. A workspace consists of one or more root folders, e.g., each of them implementing a different component of a system. This in turn defines the most important use-case for the Gropius extension — concurrent work on different components (opened inside the same workspace) and management of the issues that propagate between those components. Here, it is important to note that not all components necessarily originate from the same project.
 
 The first step is to define our workspace, import the projects and components that we plan to work on and then map them to the corresponding component versions.
 
@@ -119,9 +119,9 @@ mappings: [] # empty, since no component version corresponds to anything in this
 
 ## 2. Component Versions View
 
-A thing to note is that, in Gropius, we do not directly work on components, but rather, we instead work on component versions. Inside the Component Versions View, we see a structure that lists all repositories currently opened in our workspace, the components affected by those repositories, and the component versions worked upon.
+A thing to note is that, in Gropius, we do not directly work with components, but rather with component versions. Inside the Component Versions View, we see a structure that lists all repositories currently opened in our workspace, the components affected by those repositories, and the component versions worked upon.
 
-E.g., we have a component called _Order Management Service_. When we hover over it, we can see its respective description and learn that it is a service responsible for _processing and validating orders_. Furthermore, we can also learn that, currently, there is only one version of it affected by the corresponding repository opened so far, and that is _v2_. But, as already stated, we work inside a workspace that consists of different repositories. This is why we can also see the same component listed under the repository multi-component-root. There, the code opened affects two versions of the service, those being _v1_ and _v2_.
+E.g., we have a component called _Order Management Service_. When we hover over it, we can see its respective description. FWe can also learn that, currently, there is only one version of it affected by the corresponding folder, and that is _v2_. But since we work inside a workspace that consists of multiple root folders, we can also see the same component listed under the folder _multi-component-root_. There, the code opened affects two versions of the service, those being _v1_ and _v2_.
 
 <!-- Component Versions -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/4776fcc4-e4c8-43aa-ae40-4985d88e3d0e" />

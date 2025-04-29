@@ -119,9 +119,9 @@ mappings: [] # empty, since no component version corresponds to anything in this
 
 ## 2. Component Versions View
 
-A thing to note is that, in Gropius, we do not directly work with components, but rather with component versions. Inside the Component Versions View, we see a structure that lists all repositories currently opened in our workspace, the components affected by those repositories, and the component versions worked upon.
+In Gropius we do not only work with components, but also with component versions. Inside the Component Versions View, we see a structure that lists all repositories currently opened in our workspace, the components affected by those repositories, and the component versions worked upon.
 
-E.g., we have a component called _Order Management Service_. When we hover over it, we can see its respective description. FWe can also learn that, currently, there is only one version of it affected by the corresponding folder, and that is _v2_. But since we work inside a workspace that consists of multiple root folders, we can also see the same component listed under the folder _multi-component-root_. There, the code opened affects two versions of the service, those being _v1_ and _v2_.
+E.g., we have a component called _Order Management Service_. When we hover over it, we can see its description. We can also see that there is only one version of it affected by the corresponding folder, and that is _v2_. But since we work inside a workspace that consists of multiple root folders, we can also see the same component listed under the folder _multi-component-root_. There, the code opened affects two versions of the service, those being _v1_ and _v2_.
 
 <!-- Component Versions -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/4776fcc4-e4c8-43aa-ae40-4985d88e3d0e" />

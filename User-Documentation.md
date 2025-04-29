@@ -59,20 +59,59 @@ Then, we can add additional folders to our workspace.
 ![image](https://github.com/user-attachments/assets/a4075572-276a-4c67-a434-f1f298ebbef8)
 
 ### Mapping Folders to Component Versions
-The Gropius extension requires a mapping configuration for each workspace root folder to connect your local development environment with the Gropius issue management system. This mapping establishes which folders in your workspace correspond to which component versions and components in Gropius.
+The Gropius extension requires a mapping configuration for each workspace root folder to connect your local development environment with the Gropius issue management system. This mapping establishes which folders in your workspace correspond to which component versions in Gropius.
 
 #### Configuration Structure
-For each workspace root folder, you need to configure the **mapping of folders to Gropius component versions**: This mapping associates specific folders in your workspace with corresponding components in Gropius. The mapping doesn't need to cover every folder in your workspace (partial mapping is allowed). Mappings must not overlap to prevent ambiguity
+For each workspace root folder, you need to create a `.gropius.yaml` configuration file at the root of that folder. This file defines how folders within that workspace root map to Gropius components and component versions. The mapping does not need to cover every folder in your workspace (partial mapping is allowed - some root folders can be unmapped). Mappings must not overlap to prevent ambiguity.
+
+Example of a root folder structure including the `.gropius.yaml` configuration file:
+
+![image](https://github.com/user-attachments/assets/18d1c9a1-dda7-4a92-a137-efa980850c4a)
 
 **Two Options for Mapping Components**: You have two distinct ways to map your folders to components:
 
 * **Option 1:** Direct Component Version Mapping: Map a folder directly to a specific component version using its component version ID
 This is the most precise mapping option as it targets an exact version.
 
+`.gropius.yaml` using direct component version mapping:
+
+```
+mappings:
+  - path: "/"
+    componentVersion: "component-version-id"  # ID of the specific component version
+```
+
+This maps the entire root folder to a specific component version.
+
+You can also map specific subfolders:
+
+```
+mappings:
+  - path: "/src"
+    componentVersion: "component-version-id-1"  # ID of Component A Version 1.0
+  - path: "/docs"
+    componentVersion: "component-version-id-2"  # ID of Documentation Component Version 2.3
+```
+
 * **Option 2:** ComponentID + ProjectID Mapping: Map a folder to a component ID combined with a project ID. This automatically resolves to ALL component versions in the specified project that match the component. This is useful when you want to work with all versions of a component within a specific project.
 
-<!-- Workspace View -->
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/b84302a2-e362-4391-a831-eca25f09c65f" />
+Example `.gropius.yaml` using component + project mapping:
+
+```
+mappings:
+  - path: "/frontend"
+    project: "project-id"       # ID of your project
+    component: "component-id"   # ID of frontend component that has multiple versions in this project
+  - path: "/backend"
+    project: "project-id"       # Same or different project ID
+    component: "component-id"   # ID of backend component
+```
+
+If a root folder doesn't correspond to any Gropius component version, you can still create an empty mapping file:
+
+```
+mappings: [] # empty, since no component version corresponds to anything in this root folder
+```
 
 [🔝 Back to Top](#user-documentation)
 

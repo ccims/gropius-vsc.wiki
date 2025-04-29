@@ -332,12 +332,12 @@ These are customizable fields that define additional structured information for 
 
 ## 5. Workspace Graph and Issue Graph
 
-Gropius also allows visualizing entire project architectures using **interactive graphs**:
+Gropius also allows visualizing a graph for a workspace and using **interactive graphs**:
 
-<!-- Project Graphs -->
+<!-- Issue Graph -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/806e8edd-9631-438d-aeca-48f6c3910cf8" />
 
-<!-- Full Project Graph -->
+<!-- Workspace Graph -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/7153831f-40d1-490f-b3fa-725b2ae53054" />
 
 [🔝 Back to Top](#user-documentation)

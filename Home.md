@@ -31,9 +31,6 @@ Explore key concepts related to Gropius and its integration with VS Code.
 - **[Old Gropius VS Code Extension Explained](https://github.com/ccims/gropius-vsc/wiki/Old-Gropius-VS-Code-Extension-Explained)**  
   Understand the features and limitations of the previous Gropius VS Code extension.
 
-- **[Workspaces](https://github.com/ccims/gropius-vsc/wiki/Workspaces)**  
-  Understand how **workspaces** are managed within the extension and how they can help organize your projects.
-
 ### 🔹 [Adding Templates for GraphQL Components](https://github.com/ccims/gropius-vsc/wiki/Adding-templates-for-GraphQL-components)
 Learn how to add templates for GraphQL components to streamline your development process.
 

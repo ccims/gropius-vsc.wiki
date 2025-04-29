@@ -265,8 +265,7 @@ Additionally, you can **create new labels** — set a title, description, and co
 
 ### Affected Entities
 
-We can also see all **entities affected** by the issue.  
-In our ongoing example, _Load Balancing and Horizontal Scaling_ affects the project _Package Delivery System_, as well as several component versions.
+We can also see all **entities affected** by the issue. In our ongoing example, _Load Balancing and Horizontal Scaling_ affects the project _Package Delivery System_, as well as several component versions. Affected entities can also be removed for the issue through the extension.
 
 <!-- Affected Entities -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/1ae3971c-29a6-483e-8582-8897ca4017ef" />
@@ -277,12 +276,12 @@ In our ongoing example, _Load Balancing and Horizontal Scaling_ affects the proj
 
 ### Description
 
-You can specify or edit the **description** of an issue at any time.
+You can specify or edit the **description** of an issue.
 
 <!-- Description View -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/3754ac4a-4766-4068-b6f7-acf041c9b136" />
 
-When editing, the description is loaded in a larger window on the right, with support for Markdown and Preview.
+When editing, the description is loaded in a larger window on the right, which allows you to use the Preview support by VSCode.
 
 <!-- Description Edit -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/32a401d2-d707-4b05-99ef-29cde7ab7891" />
@@ -296,10 +295,10 @@ When editing, the description is loaded in a larger window on the right, with su
 
 ### Comments
 
-You can view all **comments** related to the issue.
+You can view all **comments** related to the issue - date of creation and user are also displayed. A comment can be edited and deleted and new comments can be created similarly to the way the description can be edited.
 
 <!-- Comments -->
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/0b70da61-d573-4f11-a0f8-94844d67e1fc" />
+![image](https://github.com/user-attachments/assets/ba3b3067-dcd0-48f3-9390-99afba749094)
 
 [🔝 Back to Top](#user-documentation)
 
@@ -307,9 +306,7 @@ You can view all **comments** related to the issue.
 
 ### Related Issues
 
-One can follow and edit all **related issues**:
-
-An issue can have **outgoing relations** (defined here) and **incoming relations** (defined by other issues).
+One can view and edit all **related issues**: An issue can have **outgoing relations** (defined here) and **incoming relations** (defined by other issues).
 
 <!-- Related Issues -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/b6ab4994-4d46-46af-a0a6-7210ef238dc0" />
@@ -332,10 +329,11 @@ Adding new outgoing relations:
 
 ### Assignments
 
-You can view **who is assigned** to the issue.
+You can view **who is assigned** to the issue. New assignments can be created, current assignments can be deleted. You can search for users in a search field and you can change the type of assignment. The list of types in the dropdown depends on the assignment template.
 
 <!-- Assignments -->
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/b32dc060-fefc-4028-8a83-854b265079f8" />
+![image](https://github.com/user-attachments/assets/3e88e2c8-4d5d-423a-a562-f9f4cf849110)
+
 
 [🔝 Back to Top](#user-documentation)
 
@@ -379,11 +377,6 @@ Gropius also allows visualizing a graph for a workspace and using **interactive 
 
 ## Thank You!
 
-Thank you for using the **Gropius Visual Studio Code Extension**! 🚀  
-We hope this tool helps make your cross-component issue management easier, faster, and more efficient.
-
-For feedback, questions, or contributions, feel free to reach out via [Gropius GitHub](https://github.com/ccims) or open an issue in the [extension repository](https://github.com/ccims/gropius-vsc).
+Thank you for using the **Gropius Visual Studio Code Extension**! 🚀 We hope this tool helps make your cross-component issue management easier, faster, and more efficient. For feedback, questions, or contributions, feel free to reach out via [Gropius GitHub](https://github.com/ccims) or open an issue in the [extension repository](https://github.com/ccims/gropius-vsc).
 
 Happy coding! 👩‍💻👨‍💻
-
----

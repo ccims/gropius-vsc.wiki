@@ -70,8 +70,7 @@ Example of a root folder structure including the `.gropius.yaml` configuration f
 
 **Two Options for Mapping Components**: You have two different ways to map your folders to component versions:
 
-* **Option 1:** Direct Component Version Mapping: Map a folder directly to a specific component version using its component version ID
-This is the most precise mapping option as it targets an exact version.
+* **Option 1:** Direct Component Version Mapping: Map a folder directly to a specific component version using its component version ID. This is the most precise mapping option as it targets an exact version.
 
 `.gropius.yaml` using direct component version mapping:
 

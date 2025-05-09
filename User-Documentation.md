@@ -142,7 +142,7 @@ In this view, all issues related to a given component or component version are l
 This filtering mechanism allows you to toggle between viewing all component issues and just those affecting a specific version.
 
 <!-- Component Issues -->
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/dbcfdc7d-03bd-4b86-a3b1-2598354434de" />
+![image](https://github.com/user-attachments/assets/aa96da3f-902f-43c6-8144-3231a66671f1)
 
 The search bar allows us to search for a specific issue.
 
@@ -414,11 +414,11 @@ While in the Browser UI we have a graph for a project, the extension allows visu
 
 **Workspace Graph:** displays all Gropius component versions that exist within your VSCode workspace. The workspace graph can be accessed via a button in the Component Versions View, allowing you to visualize the architectural landscape of your entire workspace at once.
 
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/806e8edd-9631-438d-aeca-48f6c3910cf8" />
+![image](https://github.com/user-attachments/assets/9e68532d-b636-4572-adfb-e9356ce06f87)
 
 **Issue Graph:** shows the relationships between the current issue and other connected entities in the Gropius system. The issue graph can be accessed through a button in the Issue Details View.
 
-<img width="1280" alt="image" src="https://github.com/user-attachments/assets/7153831f-40d1-490f-b3fa-725b2ae53054" />
+![image](https://github.com/user-attachments/assets/c1b78402-9d57-4d13-ae92-0e155be04f91)
 
 Both graphs offer interactive functionality, allowing you to explore relationships, zoom in and out, and better understand the connections within your system.
 

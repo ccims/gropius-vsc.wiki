@@ -139,12 +139,7 @@ In this view, all issues related to a given component or component version are l
 * Clicking on any specific version tag also shows all component issues initially.
 * To see only issues affecting a particular version, use the "V" filter button in the filter toolbar - this version filter narrows the list to show only issues that affect the specifically selected component version.
 
-This filtering mechanism allows you to toggle between viewing all component issues and just those affecting a specific version.
-
-<!-- Component Issues -->
-![image](https://github.com/user-attachments/assets/aa96da3f-902f-43c6-8144-3231a66671f1)
-
-The search bar allows us to search for a specific issue.
+This filtering mechanism allows you to toggle between viewing all component issues and just those affecting a specific version. The search bar allows us to search for a specific issue.
 
 <!-- Search Bar -->
 <img width="1280" alt="image" src="https://github.com/user-attachments/assets/a3233f73-82c6-4a71-8f8e-55576992d7b8" />

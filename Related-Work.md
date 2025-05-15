@@ -24,14 +24,6 @@ This page provides an overview of key resources related to **Gropius**, includin
 - **[Gropius Graph Editor (NPM Package)](https://www.npmjs.com/package/@gropius/graph-editor)**  
   A library for visualizing and editing dependency graphs within Gropius.
 
-## 🔬 Research & Documentation
-
-- **[Gropius Paper](https://link.springer.com/chapter/10.1007/978-3-031-33976-9_1)**  
-  Academic research on Gropius, detailing its architecture and contributions to software engineering.
-
-- **[Gropius Explained (YouTube Video)](https://www.youtube.com/watch?v=kjnm0_lg180&list=PLtjoLZWOUD03560O9-_MLckqUmtw8Anox&index=3&ab_channel=SandroSpeth)**  
-  A video presentation covering the concepts and features of Gropius.
-
 ## 🛠 Testing & Demos
 
 - **[Test Page for Gropius](https://try.gropius.dev/)**  

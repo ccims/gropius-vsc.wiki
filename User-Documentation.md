@@ -354,8 +354,18 @@ Artifacts in Gropius are segments of code that are affected by or related to iss
 * For issues in other states (e.g., completed, closed), artifacts are only highlighted when the corresponding issue is opened in the Issue Details view
 * The highlighting is done using the issue icon for the first and the last line of the code block. If a line is highlighted more than once, a number appears next to it indicating the number of relevant artifacts.
 
-
 ![image](https://github.com/user-attachments/assets/3ba61806-466c-4698-906c-b239c7e7edb8)
+
+**Viewing Issue Details from Artifacts**
+
+To quickly view an issue associated with a code artifact, right-click on any line that has an artifact indicator (gutter icon) and select "View Associated Issues" from the context menu. This will open the issue in the Issue Details view. 
+
+![image](https://github.com/user-attachments/assets/df93da25-2898-4d6d-b878-13bdea9bde21)
+
+If multiple issues are associated with the same line of code, a selection menu will appear allowing you to choose which issue to view.
+
+![image](https://github.com/user-attachments/assets/5861750f-7b9e-410a-8901-59354e8f7099)
+
 
 To **create an artifact directly for the currently selected issue**:
 

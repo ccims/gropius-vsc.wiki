@@ -304,7 +304,7 @@ When editing, the description is loaded in a larger window on the right, which a
 You can view all **comments** related to the issue - date of creation and user are also displayed. A comment can be edited and deleted and new comments can be created similarly to the way the description can be edited.
 
 <!-- Comments -->
-![image](https://github.com/user-attachments/assets/ba3b3067-dcd0-48f3-9390-99afba749094)
+![image](https://github.com/user-attachments/assets/e1582ed4-49cf-435c-88c8-24b509fbfb77)
 
 [🔝 Back to Top](#user-documentation)
 
@@ -338,8 +338,7 @@ Adding new outgoing relations:
 You can view **who is assigned** to the issue. New assignments can be created, current assignments can be deleted. You can search for users in a search field and you can change the type of assignment. The list of types in the dropdown depends on the assignment template.
 
 <!-- Assignments -->
-![image](https://github.com/user-attachments/assets/3e88e2c8-4d5d-423a-a562-f9f4cf849110)
-
+![image](https://github.com/user-attachments/assets/a5ea56db-f501-4032-aa50-a78ef114e5b0)
 
 [🔝 Back to Top](#user-documentation)
 
